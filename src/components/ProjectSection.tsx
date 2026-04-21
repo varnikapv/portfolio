@@ -6,7 +6,7 @@
 import React from 'react';
 import { motion } from 'motion/react';
 import { PROJECTS } from '../constants/data';
-import { ArrowUpRight } from 'lucide-react';
+import { ChevronDown } from 'lucide-react';
 
 interface ProjectCardProps {
   project: typeof PROJECTS[0];
@@ -18,7 +18,10 @@ export function ProjectSection() {
     <section id="work" className="mx-4 md:mx-12 lg:mx-24 border-x border-brand-line">
       <div className="flex items-center justify-between border-y border-brand-line p-8 lg:px-20">
         <span className="design-label">Selected Works / 01-03</span>
-        <span className="design-label">Scroll to explore</span>
+        <span className="inline-flex items-center gap-2 text-[10px] uppercase tracking-[0.2em] text-brand-dim font-semibold">
+          <ChevronDown className="w-3.5 h-3.5" />
+          Scroll to explore
+        </span>
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
