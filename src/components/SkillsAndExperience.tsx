@@ -10,10 +10,10 @@ import { SKILLS, EXPERIENCE } from '../constants/data';
 export function SkillsAndExperience() {
   return (
     <section id="about" className="mx-4 md:mx-12 lg:mx-24 border-x border-brand-line">
-      <div className="grid grid-cols-1 lg:grid-cols-2">
+      <div className="grid grid-cols-1">
         
         {/* Experience Section */}
-        <div className="p-8 lg:p-20 border-r border-brand-line border-b lg:border-b-0">
+        <div className="p-8 lg:p-20 border-b border-brand-line">
           <div className="mb-16">
             <span className="design-label mb-2">Perspective</span>
             <h2 className="text-4xl font-bold italic font-serif">Deep Roots.</h2>
@@ -47,13 +47,13 @@ export function SkillsAndExperience() {
         </div>
 
         {/* Skills Section */}
-        <div className="p-8 lg:p-20 bg-brand-surface border-b border-brand-line lg:border-b-0">
+        <div className="p-8 lg:p-20 bg-brand-surface">
           <div className="mb-16">
             <span className="design-label mb-2">Abilities</span>
             <h2 className="text-4xl font-bold italic font-serif">The Stack.</h2>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-px bg-brand-line border border-brand-line">
+          <div className="grid grid-cols-1 gap-px bg-brand-line border border-brand-line">
             {SKILLS.map((skillGroup, index) => (
               <motion.div 
                 key={index}

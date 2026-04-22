@@ -11,31 +11,8 @@ import { Mail, Linkedin, Github, ArrowRight } from 'lucide-react';
 export function ContactSection() {
   return (
     <section id="contact" className="mx-4 md:mx-12 lg:mx-24 border-x border-brand-line">
-      <div className="grid grid-cols-1 lg:grid-cols-2 min-h-[400px]">
-        <div className="p-8 lg:p-20 border-r border-brand-line flex flex-col justify-end">
-          <span className="design-label mb-4">Let's Connect</span>
-          <h2 className="text-5xl md:text-7xl font-bold leading-[0.9] mb-12 italic font-serif">
-            Ready to <br /> 
-            <span className="text-brand-dim not-italic font-sans uppercase font-black">START?</span>
-          </h2>
-          
-          <div className="space-y-12">
-            <ContactLink 
-              icon={<Mail className="w-5 h-5" />} 
-              label="Inquiry" 
-              value={PERSONAL_INFO.email} 
-              href={`mailto:${PERSONAL_INFO.email}`} 
-            />
-            <ContactLink 
-              icon={<Linkedin className="w-5 h-5" />} 
-              label="Network" 
-              value={PERSONAL_INFO.name} 
-              href={PERSONAL_INFO.linkedin} 
-            />
-          </div>
-        </div>
-
-        <div className="bg-brand-surface p-8 lg:p-20 flex flex-col justify-between">
+      <div className="grid grid-cols-1 min-h-[400px]">
+        <div className="bg-brand-surface p-8 lg:p-20 flex flex-col justify-between border-b border-brand-line">
           <div>
             <div className="flex justify-between items-center mb-12">
               <span className="design-label">Status</span>
@@ -69,6 +46,29 @@ export function ContactSection() {
             </div>
           </div>
         </div>
+
+        <div className="p-8 lg:p-20 flex flex-col justify-end">
+          <span className="design-label mb-4">Let's Connect</span>
+          <h2 className="text-5xl md:text-7xl font-bold leading-[0.9] mb-12 italic font-serif">
+            Ready to <br /> 
+            <span className="text-brand-dim not-italic font-sans uppercase font-black">CONNECT?</span>
+          </h2>
+
+          <div className="space-y-12">
+            <ContactLink 
+              icon={<Mail className="w-5 h-5" />} 
+              label="Inquiry" 
+              value={PERSONAL_INFO.email} 
+              href={`mailto:${PERSONAL_INFO.email}`} 
+            />
+            <ContactLink 
+              icon={<Linkedin className="w-5 h-5" />} 
+              label="Network" 
+              value={PERSONAL_INFO.name} 
+              href={PERSONAL_INFO.linkedin} 
+            />
+          </div>
+        </div>
       </div>
 
       <motion.a 
@@ -78,7 +78,7 @@ export function ContactSection() {
         className="block bg-brand-fg text-brand-bg p-8 lg:p-12 border-t border-brand-line text-center group transition-colors"
       >
         <div className="flex items-center justify-between font-extrabold uppercase tracking-[0.2em] text-xl md:text-2xl">
-          <span>START A CONVERSATION</span>
+          <span>READY TO CONNECT</span>
           <span className="text-3xl group-hover:translate-x-4 transition-transform duration-500">→</span>
         </div>
       </motion.a>
